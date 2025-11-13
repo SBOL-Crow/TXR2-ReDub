@@ -22,7 +22,7 @@ Crave tweaked a lot of rival cars during the localization process to only displa
 
 - **All menu text, including car and part descriptions, was revised and restored**
   
-  Originally, the car and part descriptions gave off the impression they were written by someone who had very little interest in the tuning scene. Often containing rather unspecific terms like "Full race tune", the detailed descriptions from the original were restored allowing players to know *exactly* what is going into their ride. This also clues the average player in on mechanics that they'd normally have no idea about, like tire wear and body rigidity. A majority of system text was also cleaned up to read more smoothly.
+Originally, the car and part descriptions gave off the impression they were written by someone who had very little interest in the tuning scene. Often containing rather unspecific terms like "Full race tune", the detailed descriptions from the original were restored allowing players to know *exactly* what is going into their ride. This also clues the average player in on mechanics that they'd normally have no idea about, like tire wear and body rigidity. A majority of system text was also cleaned up to read more smoothly.
 
 - **All original B.A.D names, including the special starting names, have been translated and restored back to their original forms.**
 

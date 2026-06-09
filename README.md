@@ -3,7 +3,7 @@ An extensive retranslation of Tokyo Xtreme Racer 2 and Tokyo Highway Challenge 2
 # Features
 - **All 372 Rivals have received newly updated descriptions.** 
 
-Translated from the original Japanese text while ensuring it still flows naturally, you can now experience the story as Genki originally intended.
+Translated from the original Japanese text while ensuring it still flows naturally, you can now experience the story as Genki originally intended. The descriptions for each subleader have also been revised, allowing players to find and defeat them much more easily without needing to consult a guide or ask for help.
 - **All 372 Rivals have had their original names restored.**
 
 Utilizing the full two lines of space each rival has that often went unused in the international versions, all street names (with the exception of #90, Unstoppable Black Dragon's Dream, and #215, Coldhearted Emotionless Nobleman due to character limits) have been faithfully restored.

@@ -26,7 +26,7 @@ Originally, the car and part descriptions gave off the impression they were writ
 
 - **All original B.A.D names, including the special starting names, have been translated and restored back to their original forms.**
 
-Crave took many creative liberties with the many nouns and adjectives that form the B.A.D Name system present in SB2. Specifically, a lot of the potential early names were overly negative while other nouns/adjectives are completely different from their intended form. After extensive transcribing via Google's OCR using the official guidebook before translation and implementation, all 240 nouns and adjectives from the original release are now available to obtain.
+Crave took many creative liberties with the numerous nouns and adjectives that form the B.A.D Name system present in SB2. Specifically, a lot of the potential early names were overly negative (Worthless, Rat) while other nouns/adjectives (Nightmare, Phantasmic) are completely different from their intended form. After extensive transcribing via Google's OCR using the official guidebook before translation and implementation, all 240 nouns and adjectives from the original release are now available to obtain.
 
 # Installation
 Before downloading the latest release, navigate to the folder that contains your copy of TXR2/THC2 and check the file extension affixed to your game's cue file. These are separate from the .BIN tracks that contain the game's raw data and are often self-titled: for example, Tokyo Xtreme Racer 2 [USA].xxx. If the file extension is listed as `.GDI`, then you will be able to install the patch without issue. If the file extension is instead `.CUE/.CDI`, then you will need to find a .GDI version of the game before continuing.

@@ -60,4 +60,4 @@ Being a perfectionist, there's a few nagging things with this mod that I'm unabl
 - [MadEdit](https://sourceforge.net/projects/madedit/), the hex editor of choice I used extensively for both this project and Zero's ReDub; while antiquated now, it's still reliable and gets the job done, especially with its support for SHIFT-JIS making any text extraction from SB2 + SB0 very easy
 - [Shutokō Battle Rival Database](https://genkirivalproject.fandom.com/wiki/Main_Page_%2B_Progress_Report); by far and away the best resource for all rival data on the Internet, this was a lifesaver early on in the project since it saved me hours of having to extract and translate rival information from SB2 manually
 - [redream](https://redream.io/), my personal choice of emulator for Dreamcast TXRs that I used to test everything
-- My friends, family, and the TXR community for all of their support and giving me the motivation to finish these projects. <3
+- My friends, family, and the TXR community for all of their support. Without them, I'd probably never have the motivation to finish these projects. <3
